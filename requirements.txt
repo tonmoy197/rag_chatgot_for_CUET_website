@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+python-dotenv
+httpx
+beautifulsoup4
+trafilatura
+pymupdf
+pillow
+pytesseract
+numpy
+faiss-cpu
+openai
+typer
+rich
+
